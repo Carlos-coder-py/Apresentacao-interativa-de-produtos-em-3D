@@ -1,0 +1,12 @@
+# Versões mínimas. Depois de confirmar que tudo funciona na sua
+# máquina, rode  pip freeze > requirements-travado.txt  para registrar
+# as versões exatas e instalar as mesmas na máquina da feira.
+ursina>=7.0
+panda3d>=1.10.14
+opencv-python>=4.8
+numpy
+mediapipe
+qrcode>=7.4
+pyperclip
+# Opcional, só para modelos .glb:
+# panda3d-gltf>=1.2
