@@ -10,6 +10,4 @@ models/
   meu_produto/        seus modelos (.obj com texturas, ou .glb)
 ```
 
-Somente a pasta `exemplo/` vai para o GitHub. As outras ficam só no seu
-computador (veja o `.gitignore`). A subpasta `cache/` de cada produto é
-criada automaticamente na primeira execução e pode ser apagada.
+A subpasta `cache/` de cada produto é criada automaticamente na primeira execução e pode ser apagada.
