@@ -1,0 +1,112 @@
+{
+  "idioma_padrao": "pt",
+  "idiomas": [
+    "pt",
+    "en",
+    "es"
+  ],
+  "janela": {
+    "titulo": "Apresentação Interativa de Produtos",
+    "largura": 1400,
+    "altura": 800,
+    "tela_cheia": false
+  },
+  "quiosque": {
+    "ativo": false,
+    "manter_tela_ligada": true,
+    "esconder_cursor": true
+  },
+  "camera": {
+    "indice": 0,
+    "largura": 1280,
+    "altura": 720,
+    "usar_mjpg": true,
+    "reconectar_segundos": 3.0
+  },
+  "fundo": {
+    "desfoque": 25,
+    "reducao": 4,
+    "escurecer": 0.25,
+    "cor_sem_camera": [
+      12,
+      14,
+      20
+    ]
+  },
+  "deteccao": {
+    "backend": "auto",
+    "modelo_tasks": "assets/modelos/hand_landmarker.task",
+    "max_maos": 3,
+    "confianca_deteccao": 0.7,
+    "confianca_rastreamento": 0.6
+  },
+  "trava_mao": {
+    "tamanho_minimo_palma": 0.05,
+    "distancia_max_reencontro": 0.18,
+    "tempo_perda_trava": 0.7,
+    "peso_tamanho": 1.0,
+    "peso_centralidade": 0.6
+  },
+  "filtro": {
+    "min_cutoff": 1.0,
+    "beta": 6.0,
+    "d_cutoff": 1.0
+  },
+  "gestos": {
+    "rotacao_y_sens": 300,
+    "rotacao_x_sens": 200,
+    "rotacao_x_min": -25,
+    "rotacao_x_max": 25,
+    "zoom_sens": 1.8,
+    "zona_morta_xy": 0.0015,
+    "zona_morta_zoom": 0.008,
+    "punho_fator": 1.0,
+    "punho_tempo_confirma": 0.8,
+    "punho_cooldown": 1.2,
+    "tempo_dwell_hotspot": 0.9,
+    "raio_hotspot_tela": 0.06
+  },
+  "cena": {
+    "tamanho_padrao": 1.8,
+    "camera_z": -5.0,
+    "zoom_min": -7.5,
+    "zoom_max": -2.0,
+    "rotacao_automatica": 20,
+    "exposicao": 1.6,
+    "enviar_para_gpu_no_inicio": true
+  },
+  "tempos": {
+    "rotacao_automatica_apos": 1.5,
+    "tutorial_apos": 4.0,
+    "atrator_apos": 30.0
+  },
+  "atrator": {
+    "ativo": true,
+    "tempo_por_produto": 20.0,
+    "tempo_por_hotspot": 4.5,
+    "alternar_idiomas": true
+  },
+  "interface": {
+    "fonte": "assets/fontes/marca.ttf",
+    "logo": "logo_empresa.png",
+    "logo_altura": 0.13,
+    "logo_largura_max": 0.42,
+    "logo_fundo": "auto",
+    "cor_destaque": [
+      255,
+      196,
+      0
+    ],
+    "cor_painel": [
+      255,
+      255,
+      255
+    ],
+    "opacidade_painel": 0.8,
+    "mostrar_esqueleto": true,
+    "mostrar_qrcode": true
+  },
+  "debug": {
+    "simular_mao_com_mouse": false
+  }
+}

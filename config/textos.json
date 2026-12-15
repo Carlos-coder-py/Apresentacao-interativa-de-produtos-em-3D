@@ -1,0 +1,52 @@
+{
+  "carregando": {
+    "pt": "Carregando produtos...",
+    "en": "Loading products...",
+    "es": "Cargando productos..."
+  },
+  "preparando_modelo": {
+    "pt": "Preparando o modelo pela primeira vez...",
+    "en": "Preparing the model for the first time...",
+    "es": "Preparando el modelo por primera vez..."
+  },
+  "dica_controles": {
+    "pt": "Mão aberta: girar e inclinar\nPinça: zoom\nApontar: ver detalhes\nPunho: próximo produto",
+    "en": "Open hand: rotate and tilt\nPinch: zoom\nPoint: see details\nFist: next product",
+    "es": "Mano abierta: girar e inclinar\nPinza: zoom\nSeñalar: ver detalles\nPuño: siguiente producto"
+  },
+  "segure_para_trocar": {
+    "pt": "Segure para trocar",
+    "en": "Hold to switch",
+    "es": "Mantén para cambiar"
+  },
+  "convite": {
+    "pt": "Levante a mão para interagir",
+    "en": "Raise your hand to interact",
+    "es": "Levanta la mano para interactuar"
+  },
+  "tutorial_girar": {
+    "pt": "Mova a mão aberta para girar",
+    "en": "Move your open hand to rotate",
+    "es": "Mueve la mano abierta para girar"
+  },
+  "tutorial_zoom": {
+    "pt": "Afaste e aproxime os dedos para zoom",
+    "en": "Spread and pinch your fingers to zoom",
+    "es": "Separa y junta los dedos para hacer zoom"
+  },
+  "tutorial_apontar": {
+    "pt": "Aponte para um ponto amarelo para ver detalhes",
+    "en": "Point at a yellow dot to see details",
+    "es": "Señala un punto amarillo para ver detalles"
+  },
+  "tutorial_punho": {
+    "pt": "Feche a mão para ver o próximo produto",
+    "en": "Close your hand for the next product",
+    "es": "Cierra la mano para ver el siguiente producto"
+  },
+  "qrcode_legenda": {
+    "pt": "Escaneie e saiba mais",
+    "en": "Scan to learn more",
+    "es": "Escanea y descubre más"
+  }
+}
