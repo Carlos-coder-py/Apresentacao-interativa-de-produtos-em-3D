@@ -240,6 +240,3 @@ Merge by Distance; depois o modificador Decimate.
 
 O modelo e as texturas de `models/exemplo/` foram gerados por código para
 este projeto e podem ser usados livremente.
-O modelo e as texturas de `models/exemplo/` foram gerados por código para
-este projeto e podem ser usados livremente.
- 
