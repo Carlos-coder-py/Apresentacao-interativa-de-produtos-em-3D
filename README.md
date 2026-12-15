@@ -50,7 +50,19 @@ pip install -r requirements.txt
 python main.py
 ```
 
-Copie para a pasta do projeto a sua pasta `models/` e o `logo_empresa.png`.
+Na primeira execução, o app cria `config/config.json` e
+`config/produtos.json` a partir dos arquivos `*.exemplo.json`. Edite esses
+dois arquivos com as suas configurações e o seu catálogo. Eles ficam só no
+seu computador: o `.gitignore` impede que sejam enviados ao GitHub, junto
+com modelos 3D, caches, logs, logo e fonte.
+ 
+Depois, coloque:
+- os modelos em `models/<pasta do produto>/` (veja "Catálogo" abaixo);
+- a logo em `logo_empresa.png` (opcional);
+- a fonte da marca em `assets/fontes/marca.ttf` (opcional).
+ 
+Para voltar à configuração de fábrica, apague `config.json` ou
+`produtos.json`: eles são recriados a partir dos exemplos.
 
 ## Gestos do visitante
 
@@ -90,9 +102,9 @@ central e a segue. Quem passa atrás não rouba o controle.
 
 ```json
 {
-  "id": "hyperweld",
-  "pasta": "produto2",
-  "modelo": "hyperweld.obj",
+  "id": "produto1",
+  "pasta": "produto1",
+  "modelo": "modelo.obj",
   "texturas": { "basecolor": "...", "metallic": "...", "roughness": "...", "normal": "..." },
   "escala": 1.0,
   "rotacao_inicial": [0, 180, 0],
