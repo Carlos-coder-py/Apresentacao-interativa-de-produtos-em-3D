@@ -1,16 +1,15 @@
 [
   {
-    "_leia": "Arquivo de EXEMPLO. Na primeira execução o app copia este arquivo para produtos.json, que é o que vale. Um bloco por produto; veja LEIAME.md.",
-    "id": "produto1",
-    "pasta": "produto1",
-    "modelo": "modelo.obj",
+    "id": "exemplo",
+    "pasta": "exemplo",
+    "modelo": "gabinete.obj",
     "texturas": {
       "basecolor": "basecolor.jpg",
       "metallic": "metallic.jpg",
       "roughness": "roughness.jpg",
       "normal": "normal.jpg"
     },
-    "escala": 1.0,
+    "escala": 0.85,
     "rotacao_inicial": [
       0,
       0,
@@ -18,106 +17,68 @@
     ],
     "animacao_entrada": "giro",
     "nome": {
-      "pt": "Produto 01",
-      "en": "Product 01",
-      "es": "Producto 01"
+      "pt": "Produto exemplo",
+      "en": "Sample product",
+      "es": "Producto de ejemplo"
     },
     "descricao": {
-      "pt": "Descrição curta do produto\nSegunda linha da descrição",
-      "en": "Short product description\nSecond description line",
-      "es": "Descripción corta del producto\nSegunda línea de la descripción"
+      "pt": "Modelo de demonstração incluído no projeto.\nTroque pelos seus produtos em config/produtos.json",
+      "en": "Demo model included with the project.\nReplace it with your products in config/produtos.json",
+      "es": "Modelo de demostración incluido en el proyecto.\nReemplácelo por sus productos en config/produtos.json"
     },
-    "qrcode": "https://www.exemplo.com.br/produtos/produto1",
+    "qrcode": "https://github.com/Carlos-coder-py/Apresentacao-interativa-de-produtos-em-3D",
     "hotspots": [
       {
         "posicao": [
-          0.0,
-          0.5,
-          -1.0
+          -0.27,
+          0.79,
+          -0.78
         ],
         "titulo": {
-          "pt": "Ponto de interesse",
-          "en": "Point of interest",
-          "es": "Punto de interés"
+          "pt": "Display digital",
+          "en": "Digital display",
+          "es": "Pantalla digital"
         },
         "texto": {
-          "pt": "Explicação do detalhe.\nUse F4 (ou M) para obter a posição.",
-          "en": "Explanation of this detail.\nUse F4 (or M) to get the position.",
-          "es": "Explicación del detalle.\nUse F4 (o M) para obtener la posición."
+          "pt": "Mostra a corrente de trabalho em tempo real.\n(Hotspot de exemplo — edite em produtos.json)",
+          "en": "Shows the working current in real time.\n(Sample hotspot — edit it in produtos.json)",
+          "es": "Muestra la corriente de trabajo en tiempo real.\n(Hotspot de ejemplo — edítelo en produtos.json)"
         }
-      }
-    ]
-  },
-  {
-    "id": "produto2",
-    "pasta": "produto2",
-    "modelo": "modelo.glb",
-    "escala": 1.0,
-    "rotacao_inicial": [
-      0,
-      0,
-      0
-    ],
-    "animacao_entrada": "subida",
-    "nome": {
-      "pt": "Produto 02",
-      "en": "Product 02",
-      "es": "Producto 02"
-    },
-    "descricao": {
-      "pt": "Exemplo com modelo .glb\n(materiais e texturas dentro do arquivo)",
-      "en": "Example with a .glb model\n(materials and textures inside the file)",
-      "es": "Ejemplo con modelo .glb\n(materiales y texturas dentro del archivo)"
-    },
-    "qrcode": "https://www.exemplo.com.br/produtos/produto2",
-    "hotspots": [
+      },
+      {
+        "posicao": [
+          -0.08,
+          0.41,
+          -0.78
+        ],
+        "titulo": {
+          "pt": "Botões de controle",
+          "en": "Control buttons",
+          "es": "Botones de control"
+        },
+        "texto": {
+          "pt": "Ajuste e parada de emergência.\nUse F4 (ou M) para marcar novos pontos.",
+          "en": "Adjustment and emergency stop.\nUse F4 (or M) to mark new points.",
+          "es": "Ajuste y parada de emergencia.\nUse F4 (o M) para marcar nuevos puntos."
+        }
+      },
       {
         "posicao": [
           0.0,
-          0.5,
-          -1.0
+          -0.83,
+          -0.78
         ],
         "titulo": {
-          "pt": "Ponto de interesse",
-          "en": "Point of interest",
-          "es": "Punto de interés"
+          "pt": "Ventilação",
+          "en": "Ventilation",
+          "es": "Ventilación"
         },
         "texto": {
-          "pt": "Explicação do detalhe.\nUse F4 (ou M) para obter a posição.",
-          "en": "Explanation of this detail.\nUse F4 (or M) to get the position.",
-          "es": "Explicación del detalle.\nUse F4 (o M) para obtener la posición."
+          "pt": "Grade de refrigeração frontal.",
+          "en": "Front cooling grille.",
+          "es": "Rejilla de refrigeración frontal."
         }
       }
     ]
-  },
-  {
-    "id": "produto3",
-    "pasta": "produto3",
-    "modelo": "produto3.obj",
-    "texturas": {
-      "basecolor": "basecolor.jpg",
-      "metallic": "metallic.jpg",
-      "roughness": "roughness.jpg",
-      "normal": "normal.jpg"
-    },
-    "escala": 1.0,
-    "rotacao_inicial": [
-      0,
-      0,
-      0
-    ],
-    "animacao_entrada": "escala",
-    "nome": {
-      "pt": "Produto 03",
-      "en": "Product 03",
-      "es": "Producto 03"
-    },
-    "descricao": {
-      "pt": "Descrição do produto",
-      "en": "Product description",
-      "es": "Descripción del producto"
-    },
-    "qrcode": "",
-    "hotspots": []
   }
 ]
