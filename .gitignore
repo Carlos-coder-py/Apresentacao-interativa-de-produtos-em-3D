@@ -1,0 +1,26 @@
+# Na primeira execução o app cria config.json e produtos.json a partir deles.
+config/config.json
+config/produtos.json
+
+# Modelos 3D, caches e arquivos gerados pelo app
+models/*
+!models/LEIA-ME.md
+models_compressed/
+**/cache/
+logs/*
+!logs/LEIA-ME.md
+
+# Arquivos da marca (cada usuário coloca os seus)
+logo_empresa.png
+assets/fontes/*
+!assets/fontes/LEIA-ME.md
+assets/modelos/*
+!assets/modelos/LEIA-ME.md
+
+# Python / IDE
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.vscode/
