@@ -1,10 +1,7 @@
-# Na primeira execução o app cria config.json e produtos.json a partir deles.
-config/config.json
-config/produtos.json
-
 # Modelos 3D, caches e arquivos gerados pelo app
 models/*
 !models/LEIA-ME.md
+!models/exemplo/
 models_compressed/
 **/cache/
 logs/*
