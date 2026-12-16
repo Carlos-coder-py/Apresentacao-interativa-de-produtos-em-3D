@@ -81,9 +81,6 @@ O projeto já abre com o produto exemplo. Para usar os seus produtos:
 Os parâmetros da apresentação (câmera, gestos, tempos, tamanho do
 produto, logo, quiosque...) ficam em `config/config.json`.
  
-Seus modelos 3D, logo, fonte, caches e logs não vão para o GitHub: o
-`.gitignore` envia só o produto exemplo.
- 
 ## Gestos do visitante
  
 | Gesto | Ação |
