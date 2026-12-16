@@ -42,8 +42,8 @@ assets/
 models/
   exemplo/gabinete.obj     produto de demonstração
   exemplo/texturas/...     basecolor, metallic, roughness, normal
-  <seu produto>/...        seus modelos (ficam fora do Git)
-logo_empresa.png           sua logo (opcional, fica fora do Git)
+  <seu produto>/...        seus modelos
+logo_empresa.png           sua logo (opcional)
 logs/apresentacao.log      log com rotação automática (criado pelo app)
 apresentacao/              código
   app.py                   controlador: modos, gestos, troca de produto, teclas
